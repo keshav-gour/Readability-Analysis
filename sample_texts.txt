@@ -1,0 +1,11 @@
+EASY TEXT:
+
+The sun is shining. Children are playing in the park. Everyone is happy.
+
+MEDIUM TEXT:
+
+Machine learning is a branch of artificial intelligence that enables computers to learn from data and improve their performance over time.
+
+COMPLEX TEXT:
+
+Contemporary computational methodologies utilize sophisticated multidimensional architectures to facilitate autonomous optimization and probabilistic inference within heterogeneous information systems.
